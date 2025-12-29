@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>羊了个羊 - 三消游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🐑 羊了个羊</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">关卡:</span>
+                    <span id="level">1/2</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">剩余:</span>
+                    <span id="remaining">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-board" id="gameBoard">
+            <!-- 卡片将通过JavaScript动态生成 -->
+        </div>
+
+        <div class="slot-area">
+            <div class="slot-container" id="slotContainer">
+                <!-- 槽位将通过JavaScript动态生成 -->
+            </div>
+            <div class="game-controls">
+                <button id="shuffleBtn" class="btn btn-secondary">🔀 洗牌</button>
+                <button id="undoBtn" class="btn btn-secondary">↩️ 撤销</button>
+                <button id="restartBtn" class="btn btn-primary">🔄 重新开始</button>
+            </div>
+        </div>
+
+        <div class="game-overlay" id="gameOverlay">
+            <div class="overlay-content">
+                <h2 id="overlayTitle">游戏结束</h2>
+                <p id="overlayMessage"></p>
+                <button id="overlayBtn" class="btn btn-primary">再来一局</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
